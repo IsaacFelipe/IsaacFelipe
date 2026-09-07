@@ -40,8 +40,10 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
 <br/><br/>
 
 <p align="left">
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img alt="Agno" src="https://img.shields.io/badge/Agno-4B32C3?style=for-the-badge&logoColor=white"/>
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img alt="Google Gemini" src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
   <img alt="RAG / ChromaDB" src="https://img.shields.io/badge/RAG%20%2F%20ChromaDB-FF6F00?style=for-the-badge&logoColor=white"/>
   <img alt="Groq" src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
 </p>
@@ -75,6 +77,7 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
 | Projeto | Descrição | Stack |
 |---|---|---|
 | **[Projeto Rafael](https://github.com/IsaacFelipe/startup-rafael)** — Fundador & Dev de IA/Backend | Startup AgeTech/HealthTech: infraestrutura de cuidado contínuo para idosos, com agentes LangChain + voz (STT/TTS) | LangChain · Groq · FastAPI · React · MySQL |
+| **[API de Geração de Imagens com IA](https://github.com/IsaacFelipe/API-de-gera-o-de-imagens-com-IA)** | Aplicação web assíncrona com agente inteligente (Agno + Gemini) orquestrando geração via FLUX.1 (Hugging Face) em segundo plano | Agno · Google Gemini · FastAPI · Hugging Face · JavaScript |
 | **SC-HydraSense** — Designer UI/UX & Coord. de Arquitetura *(Hospital São Camilo / IMT)* | Sistema multiplataforma para controle de hidratação e treino de atletas, em equipe de 6 | Figma · Google Stitch · FastAPI · RAG/ChromaDB |
 | **Silmang Equipamentos Industriais** — Arquiteto de Software *(freelance)* | Substituição de processo manual de cotação por sistema com motor de precificação (6 variáveis fiscais) | Levantamento de requisitos · Modelagem de dados · Arquitetura de sistema |
 | **[Website Rokuzen](https://github.com/IsaacFelipe/Website-Rokuzen)** | Sistema web responsivo para gestão em tempo real de postos de atendimento | JavaScript · MySQL |
