@@ -65,8 +65,8 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
 <img align="left" alt="HTML5" title="HTML5" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
 <img align="left" alt="CSS3" title="CSS3" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 <img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img align="left" alt="React" title="React (aprendendo)" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-<img align="left" alt="Tailwind CSS" title="Tailwind CSS (aprendendo)" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
+<img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+<img align="left" alt="Tailwind CSS" title="Tailwind CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 
 <br/><br/>
 
@@ -76,12 +76,12 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **[Projeto Rafael](https://github.com/IsaacFelipe/startup-rafael)** — Fundador & Dev de IA/Backend | Startup AgeTech/HealthTech: infraestrutura de cuidado contínuo para idosos, com agentes LangChain + voz (STT/TTS) | LangChain · Groq · FastAPI · React · MySQL |
-| **[API de Geração de Imagens com IA](https://github.com/IsaacFelipe/API-de-gera-o-de-imagens-com-IA)** | Aplicação web assíncrona com agente inteligente (Agno + Gemini) orquestrando geração via FLUX.1 (Hugging Face) em segundo plano | Agno · Google Gemini · FastAPI · Hugging Face · JavaScript |
-| **SC-HydraSense** — Designer UI/UX & Coord. de Arquitetura *(Hospital São Camilo / IMT)* | Sistema multiplataforma para controle de hidratação e treino de atletas, em equipe de 6 | Figma · Google Stitch · FastAPI · RAG/ChromaDB |
-| **Silmang Equipamentos Industriais** — Arquiteto de Software *(freelance)* | Substituição de processo manual de cotação por sistema com motor de precificação (6 variáveis fiscais) | Levantamento de requisitos · Modelagem de dados · Arquitetura de sistema |
-| **[Website Rokuzen](https://github.com/IsaacFelipe/Website-Rokuzen)** | Sistema web responsivo para gestão em tempo real de postos de atendimento | JavaScript · MySQL |
-| **[Poligênio](https://github.com/IsaacFelipe/Poligenio)** | Jogo educacional inspirado no "Show do Milhão", para o Colégio Poliedro | Java |
+| **[Projeto Rafael](https://github.com/IsaacFelipe/startup-rafael)** — Fundador & Dev de IA/Backend | Startup AgeTech/HealthTech: infraestrutura de cuidado contínuo para idosos com agente autônomo, memória persistente, interface de voz e dashboard interativo | Agno · Ollama · PostgreSQL · React 19 · Vite · Tailwind · Framer Motion |
+| **[API de Geração de Imagens com IA](https://github.com/IsaacFelipe/API-de-gera-o-de-imagens-com-IA)** | Aplicação web assíncrona com agente inteligente (Agno + Gemini) orquestrando geração via FLUX.1 (Hugging Face) em segundo plano | Agno · Google Gemini · FastAPI · Hugging Face (FLUX.1) · JavaScript |
+| **[SC-HydraSense / Aquality](https://github.com/gacsilva2005/Aquality)** — Eng. de IA & UI/UX *(Hospital São Camilo / IMT)* | Plataforma de monitoramento de hidratação para atletas. Atuação no container de IA (Gemini + Whisper), Design System atômico e motor de relatórios PDF | FastAPI · Agno · Google Gemini · Whisper · ChromaDB · React · TypeScript |
+| **Silmang Equipamentos Industriais** — Arquiteto de Software *(freelance)* | Substituição de processo manual de cotação por sistema com motor de precificação parametrizado (6 variáveis fiscais) | Levantamento de requisitos · Modelagem de dados · Arquitetura de software |
+| **[Website Rokuzen](https://github.com/IsaacFelipe/Website-Rokuzen)** | Sistema web fullstack para gestão operacional e agendamento de atendimentos, com múltiplos painéis administrativos e autenticação | Node.js · Express · MySQL · JavaScript · REST API |
+| **[Poligênio](https://github.com/IsaacFelipe/Poligenio)** | Software desktop educacional gamificado para o Colégio Poliedro, com gestão dinâmica de salas, banco de questões e notificações | Java 17 · Swing (GUI) · MySQL (JDBC) · JavaMail · Maven |
 
 ---
 
