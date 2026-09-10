@@ -33,6 +33,7 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
 
 <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 <img align="left" alt="FastAPI" title="FastAPI" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" />
+<img align="left" alt="GitHub Actions" title="GitHub Actions" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />
 <img align="left" alt="MySQL" title="MySQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
 <img align="left" alt="Java" title="Java" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
 <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
@@ -46,6 +47,9 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
   <img alt="RAG / ChromaDB" src="https://img.shields.io/badge/RAG%20%2F%20ChromaDB-FF6F00?style=for-the-badge&logoColor=white"/>
   <img alt="Groq" src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+  <img alt="Render" src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
+  <img alt="Sentry" src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white"/>
 </p>
 
 ### 🎨 Design & Design-to-Code
@@ -77,6 +81,7 @@ Sou estudante de Ciência da Computação no **IMT Mauá**, com foco em **Engenh
 | Projeto | Descrição | Stack |
 |---|---|---|
 | **[Projeto Rafael](https://github.com/IsaacFelipe/startup-rafael)** — Fundador & Dev de IA/Backend | Startup AgeTech/HealthTech: infraestrutura de cuidado contínuo para idosos com agente autônomo, memória persistente, interface de voz e dashboard interativo | Agno · Ollama · PostgreSQL · React 19 · Vite · Tailwind · Framer Motion |
+| **[Deploy Automatizado com CI/CD e Monitoramento](https://github.com/IsaacFelipe/Deploy-automatizado-com-CI-CD-e-monitoramento)** | Pipeline DevOps completo para API FastAPI com testes automatizados (CI com GitHub Actions), deploy contínuo (CD no Render) e observabilidade em tempo real com Sentry | FastAPI · GitHub Actions · Render · Sentry · Pytest · Python |
 | **[API de Geração de Imagens com IA](https://github.com/IsaacFelipe/API-de-gera-o-de-imagens-com-IA)** | Aplicação web assíncrona com agente inteligente (Agno + Gemini) orquestrando geração via FLUX.1 (Hugging Face) em segundo plano | Agno · Google Gemini · FastAPI · Hugging Face (FLUX.1) · JavaScript |
 | **[SC-HydraSense / Aquality](https://github.com/gacsilva2005/Aquality)** — Eng. de IA & UI/UX *(Hospital São Camilo / IMT)* | Plataforma de monitoramento de hidratação para atletas. Atuação no container de IA (Gemini + Whisper), Design System atômico e motor de relatórios PDF | FastAPI · Agno · Google Gemini · Whisper · ChromaDB · React · TypeScript |
 | **Silmang Equipamentos Industriais** — Arquiteto de Software *(freelance)* | Substituição de processo manual de cotação por sistema com motor de precificação parametrizado (6 variáveis fiscais) | Levantamento de requisitos · Modelagem de dados · Arquitetura de software |
